@@ -1,0 +1,22 @@
+So I did open the solution direct from Visual Studio 2019 then ... It works
+Problem the connection Strings in : 
+
+**ASP-NET-Online-Survey-master\Survey-online.Web\Web.config**
+
+I tryed to changed the existant by this : 
+
+<add name="LocalSqlServer" **connectionString**="Data Source=**localhost**;Initial Catalog=|DataDirectory|ASPNETDB.MDF;Integrated Security=true;User Instance=True" providerName="System.Data.SqlClient"/>
+<add name="QuestionnaireDB" connectionString="Data Source=localhost;Initial Catalog=|DataDirectory|Questionnaire.mdf;Integrated Security=true;User Instance=True" providerName="System.Data.SqlClient"/>    
+
+But this is the message I get returned by the application : 
+
+                                          Message de l'application
+    The user instance login flag is not supported on this version of SQL Server. The connection will be closed.
+
+This is really a mess the fu***** SQL Server and all his versions ... SQL Local / Local DB / SQL Express / SQL Express Local DB / SQL Server / SQL f*** the daube came to be incompatible with my code.
+
+GGGrrrrrrr !!!!!!!
+
+I should make a migration from SQL Express version x.xx fu***** to SQL Server Express 2018 version 2019 VS Community.
+
+If someone has any solve.
