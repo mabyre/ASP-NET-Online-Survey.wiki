@@ -10,7 +10,7 @@ I tryed to changed the existant by this :
 
 But this is the message I get returned by the application : 
 
-                                          Message de l'application
+                                          Message from the application
     The user instance login flag is not supported on this version of SQL Server. The connection will be closed.
 
 This is really a mess the fu***** SQL Server and all his versions ... SQL Local / Local DB / SQL Express / SQL Express Local DB / SQL Server / SQL f*** the daube came to be incompatible with my code.
