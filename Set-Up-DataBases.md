@@ -6,7 +6,9 @@ Problem the connection Strings in :
 I tryed to changed the existant by this : 
 
 <add name="LocalSqlServer" **connectionString**="Data Source=**localhost**;Initial Catalog=|DataDirectory|ASPNETDB.MDF;Integrated Security=true;User Instance=True" providerName="System.Data.SqlClient"/>
-<add name="QuestionnaireDB" connectionString="Data Source=localhost;Initial Catalog=|DataDirectory|Questionnaire.mdf;Integrated Security=true;User Instance=True" providerName="System.Data.SqlClient"/>    
+
+< add name="QuestionnaireDB" connectionString="Data Source=localhost;Initial Catalog=|DataDirectory|Questionnaire.mdf;Integrated Security=true;User Instance=True" providerName="System.Data.SqlClient"/> 
+
 
 But this is the message I get returned by the application : 
 
