@@ -23,6 +23,10 @@ I should make a migration from SQL Express version x.xx fu***** to SQL Server Ex
 
 ![]( https://drive.google.com/open?id=1KORhgvFIBrAm5_QkZfzA0kJfVN_DfE-5)
 
-If someone has any solve? Feel free to tell me.
+If someone has any solve? Feel free to tell me !
 
+## Solution
 
+This is mutch more simple explaination is here :
+
+LocalDB instances are all "User Instances", and there's no need to specify **User Instance=true** in your connection string, in fact it is not even supported (as you can see). Just remove this part and it's going to work fine.
