@@ -21,7 +21,7 @@ GGGrrrrrrr !!!!!!!
 
 I should make a migration from SQL Express version x.xx fu***** to SQL Server Express 2018 version 2019 VS Community.
 
-![Survey Online](https://drive.google.com/file/d/1KORhgvFIBrAm5_QkZfzA0kJfVN_DfE-5/view?usp=sharing)
+![Survey Online](https://drive.google.com/uc?export=view&id=1KORhgvFIBrAm5_QkZfzA0kJfVN_DfE-5)
 
 If someone has any solve? Feel free to tell me !
 
